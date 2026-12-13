@@ -54,7 +54,7 @@ src="https://komarev.com/ghpvc/?username=Samuelllks&color=ff69b4&style=flat">
 <img 
     align="left" 
     alt="Next.js" 
-    title="Next.js"
+    title="Next.js"     
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" 
@@ -132,30 +132,11 @@ src="https://komarev.com/ghpvc/?username=Samuelllks&color=ff69b4&style=flat">
 
 <p align="center">
   <a href="https://github.com/Samuelllks/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?lines=Designer%203D;Dev%20Gamer;Front-end;Scripts;FullStack&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22" />
+    <img src="https://readme-typing-svg.demolab.com/?lines=Robotica;Dev%20Gamer;software;FullStack&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22" />
   </a>
 </p>
-
-<!-- Social icons section -->
-<p align="center">
-  <a href="https://discord.gg/kU39UACX" alt="Discord" title="Dev Pro Tips Discord Server"><img width="32px" src="https://i.imgur.com/OViZO8J.png"/></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://dev.to/samuelllks"><img width="32px" alt="Dev.to" title="DenverCoder1 Dev.to" src="https://i.imgur.com/mVm29vK.png"></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://ko-fi.com/Samuelllks"><img width="32px" alt="Ko-fi" title="Buy me a coffee" src="https://i.imgur.com/PpLeD3K.png"/></a>
-<!--   &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="http://eyl327.mywebcommunity.org/promos/"><img width="32px" alt="Free Stuff" title="Free gifts for you" src="https://i.imgur.com/0uVwkoZ.png"/></a> -->
-</p>
-
 <br/>
 
-<br/>
-
-<!-- GitHub Star link -->
-<p align="center">
-  <a href="https://stars.github.com/profiles/denvercoder1/">
-    <img src="https://github.com/DenverCoder1/DenverCoder1/assets/20955511/ca15be3f-d00b-438e-91f6-fb5568c1f632" alt="GitHub Star 2023"/></a>
-</p>
 <h3>🌟 GeostationaryOrbit:</h3>
 <h4 align="left">A órbita geoestacionária 🌍 é uma órbita circular a cerca de 35.786 km 🚀 da Terra 🌐, onde o satélite 🛰️ se move com a mesma velocidade angular de rotação do planeta 🌪️. Isso faz com que o satélite pareça ficar fixo sobre um ponto específico da superfície 🌞. É usada em satélites de comunicação 📞, meteorologia 🌧️ e outros serviços que necessitam de cobertura constante 🌈. </h4>
 <a href="https://www.instagram.com/samuelmendes0/"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Comparison_satellite_navigation_orbits.svg" width="50%" height="50%"></a> 
@@ -163,7 +144,7 @@ src="https://komarev.com/ghpvc/?username=Samuelllks&color=ff69b4&style=flat">
   <h3>🌟 Reach Me on:</h3>
 
 <div align="center">
-  <a href="mailto: santamarianoticias2026@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=Gmail&logoColor=white"/></a>
+  <a href="mailto: demaviken@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=Gmail&logoColor=white"/></a>
   <a />
 </div>
 
@@ -174,40 +155,9 @@ src="https://komarev.com/ghpvc/?username=Samuelllks&color=ff69b4&style=flat">
 <div align="center">
     <img src="https://skillicons.dev/icons?i=html,css,vscode,sublime,vim,github,git,stackoverflow,atom,arduino,notion" /><br>
     <img src="https://skillicons.dev/icons?i=windows,linux,kali,raspberrypi,debian,php,python,javascript,mysql,discord" /><br>
-    <img src="https://skillicons.dev/icons?i=c,cpp,bash,pwsh,photoshop,java,htmx,neovim" /><br>
 </div>
 
-## 📈 Stats
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Samuelllks&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
-### Languages I have proficiencies in:
-
-
-![Descrição](https://upload.wikimedia.org/wikipedia/commons/d/d6/Scratch_Logo.svg)
-
-
-![Descrição](https://upload.wikimedia.org/wikipedia/commons/3/31/Ada_horizon_green_logo_with_slogan.svg)
-
-### Operating Systems:
-
-![ParrotOs](https://img.shields.io/badge/Parrot_Os-557C94?style=for-the-badge&logo=kali-linux&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-
-
-![Snake animation](https://github.com/Samuelllks/Samuelllks/blob/output/github-contribution-grid-snake.svg)
-
-
-
-  <img src="https://github.com/Samuelllks/Samuelllks/blob/main/sak.gif" alt="Sak GIF" width="100%" height="100%" style="width:auto; height:auto"/>
-</a>
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" height=0.5/>
-
 </div>
-
-
-
-<details> 
-  <summary><h2>🛠️ My Favorite Tools</h2></summary>
   <!-- Some badges are from https://github.com/Ileriayo/markdown-badges -->
 
   <h3>👨‍💻 Programming and Markup Languages</h3>
@@ -262,6 +212,10 @@ mindmap
     🚀 INNOVATION LAB
       💡 Inventor & Architect
       🌐 Visionary & Futurist
+      🧪 Experimenter
+      📐 Systems Designer
+```
+
       🧪 Experimenter
       📐 Systems Designer
 ```
