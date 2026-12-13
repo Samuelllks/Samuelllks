@@ -215,7 +215,3 @@ mindmap
       🧪 Experimenter
       📐 Systems Designer
 ```
-
-      🧪 Experimenter
-      📐 Systems Designer
-```
